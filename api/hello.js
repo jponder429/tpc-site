@@ -4,7 +4,7 @@
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const FROM = 'The Present Company <hello@thepresentco.com>';
 const REPLY_TO = 'jponder@thepresentco.com';
-const ADDRESS = 'The Present Company, 6410 N Clark St. #1280, Chicago, IL 60640';
+const ADDRESS = 'The Present Company, 4610 N Clark St. #1280, Chicago, IL 60640';
 
 const COPY = {
   en: {
